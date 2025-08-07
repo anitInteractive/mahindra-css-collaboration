@@ -449,7 +449,7 @@ h4 {
   display: flex;
   transition: transform 0.3s ease;
 }
- 
+
 .arrow-section {
   display: grid;
   grid-auto-flow: column;
@@ -472,15 +472,15 @@ h4 {
   z-index: 10;
   border-radius: 5px;
 }
- 
+
 .left-arrow {
   left: 5px;
 }
- 
+
 .right-arrow {
   right: 5px;
 }
- 
+
 .arrow:disabled {
   background-color: #ccc;
   cursor: not-allowed;
@@ -864,16 +864,16 @@ select {
 }
 
 .close-btn-main {
-    position: absolute;
-    top: 20px;
-    font-size: 35px;
-    color: #adabab;
-    cursor: pointer;
-    transition: color 0.3s ease;
-    z-index: 1;
-    right: 20px;
-    height: 15px;
-    line-height: 10px;
+  position: absolute;
+  top: 20px;
+  font-size: 35px;
+  color: #adabab;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  z-index: 1;
+  right: 20px;
+  height: 15px;
+  line-height: 10px;
 }
 
 .close-btn-main:hover {
@@ -981,6 +981,25 @@ select {
     height: 50px !important;
     padding-inline: 24px !important;
     font-size: 22px !important;
+  }
+}
+
+@media only screen and (min-width: 1700px) and (min-height: 670px) {
+  .card {
+    height: 609px;
+  }
+  .fifthPage-content {
+    height: 595px;
+  }
+  .pages {
+    width: 100vw;
+    padding-block: 50px;
+  }
+  .tractor-btn {
+    margin-bottom: 38px;
+  }
+  .left-section h2 {
+    padding-bottom: 30px;
   }
 }
 
@@ -1140,4 +1159,3 @@ select {
 }
 
 /* Bottom Buttons */
-

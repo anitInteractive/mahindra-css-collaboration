@@ -442,10 +442,6 @@ template {
   display: none;
 }
 
-#EnquireNow {
-  margin-bottom: 50px;
-}
-
 .dhartimitrasuperseederbymahindra #block-tractors-content {
   padding: 0;
 }
@@ -7847,6 +7843,11 @@ footer .hidenFooterWrap div {
   padding-top: 30px;
 }
 
+.digisense .browseByCategory,
+.digisense .browseByCategory {
+  padding: 0 !important;
+}
+
 .digisenseMainWrap {
   position: relative;
   background: transparent
@@ -11254,7 +11255,7 @@ footer {
   .dhartimitrawheatthresherbymahindra .compare_and_buy .compareTable th,
   .dhartimitrabasketthresherbymahindra .compare_and_buy .compareTable th,
   .mahindrarigidcultivator-9tynes .compare_and_buy .compareTable th {
-    min-height: 160px;
+    min-height: 100px;
     box-sizing: border-box;
   }
 }
@@ -11263,9 +11264,8 @@ footer {
   .dhartimitrawheatthresherbymahindra .compare_and_buy .compareTable td,
   .dhartimitrabasketthresherbymahindra .compare_and_buy .compareTable td,
   .mahindrarigidcultivator-9tynes .compare_and_buy .compareTable td {
-    min-height: 160px;
+    min-height: 100px;
     box-sizing: border-box;
-    height: 160px;
   }
 }
 
@@ -11698,6 +11698,15 @@ footer {
   .formWrapper {
     padding: 3rem 0;
     padding: 3rem 20px;
+  }
+  .mahindraarjun555ditractor .formWrapper {
+    margin-bottom: 3rem;
+  }
+  .notractorcontainer {
+    padding-top: 20px;
+  }
+  .listingTabDiv {
+    padding-bottom: 4rem;
   }
 }
 
@@ -22343,7 +22352,7 @@ p {
 
 @media screen and (max-width: 420px) {
   .spotlight_quick_wrapper .l3_spotlight_wrapp .imgBoxWrapp {
-    height: 376px;
+    height: 350px;
   }
 
   .innerSpotlight .bannerImg {
@@ -22357,7 +22366,7 @@ p {
 
 @media screen and (max-width: 410px) {
   .spotlight_quick_wrapper .l3_spotlight_wrapp .imgBoxWrapp {
-    height: 367px;
+    height: 347px;
   }
 
   .innerSpotlight .bannerImg {
@@ -22371,7 +22380,7 @@ p {
 
 @media screen and (max-width: 400px) {
   .spotlight_quick_wrapper .l3_spotlight_wrapp .imgBoxWrapp {
-    height: 358px;
+    height: 338px;
   }
 
   .innerSpotlight .bannerImg {
@@ -22385,7 +22394,7 @@ p {
 
 @media screen and (max-width: 390px) {
   .spotlight_quick_wrapper .l3_spotlight_wrapp .imgBoxWrapp {
-    height: 350px;
+    height: 320px;
   }
 
   .innerSpotlight .bannerImg {
@@ -22399,7 +22408,7 @@ p {
 
 @media screen and (max-width: 380px) {
   .spotlight_quick_wrapper .l3_spotlight_wrapp .imgBoxWrapp {
-    height: 341px;
+    height: 300px;
   }
 
   .innerSpotlight .bannerImg {
@@ -22413,7 +22422,7 @@ p {
 
 @media screen and (max-width: 370px) {
   .spotlight_quick_wrapper .l3_spotlight_wrapp .imgBoxWrapp {
-    height: 332px;
+    height: 300px;
   }
 
   .innerSpotlight .bannerImg {
